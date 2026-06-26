@@ -118,7 +118,7 @@ const deleteAnyGame = async (req, res) => {
 
     res.json({ success: true, data: game, message: "Game deleted successfully" })
   } catch (error) {
-    res.status(400).json({ success: false, error: "Invalid ID format" })
+    res.status(400).json({ success: false, error: "Fatal error occurred" })
   }
 }
 
